@@ -24,15 +24,15 @@ AWS comes first, GCP later. Terraform is the infrastructure-as-code target. Code
 ### Claude Code (plugin marketplace)
 
 ```
-/plugin marketplace add <OWNER>/cloud-security-skills
+/plugin marketplace add Franxx20/cloud-security-skills
 /plugin install cloud-security-skills@cloud-security-skills
 ```
 
-From a shell the equivalents are `claude plugin marketplace add <OWNER>/cloud-security-skills` and `claude plugin install cloud-security-skills@cloud-security-skills`. Plugin skills are namespaced by the plugin name.
+From a shell the equivalents are `claude plugin marketplace add Franxx20/cloud-security-skills` and `claude plugin install cloud-security-skills@cloud-security-skills`. Plugin skills are namespaced by the plugin name.
 
 ### Codex (marketplace)
 
-Codex documents support for Claude-compatible marketplaces (`.claude-plugin/marketplace.json`) and a `codex plugin marketplace add <OWNER>/cloud-security-skills` command. This repository has not been tested through that route yet; if it does not work with your Codex version, use the manual route below.
+Codex documents support for Claude-compatible marketplaces (`.claude-plugin/marketplace.json`) and a `codex plugin marketplace add Franxx20/cloud-security-skills` command. This repository has not been tested through that route yet; if it does not work with your Codex version, use the manual route below.
 
 ### Manual (works in both)
 
@@ -44,7 +44,7 @@ Copy or symlink the skill folders. Restart the agent if a skill does not appear.
 | Codex | `.agents/skills/<name>/` | `~/.agents/skills/<name>/` |
 
 ```
-git clone https://github.com/<OWNER>/cloud-security-skills.git
+git clone https://github.com/Franxx20/cloud-security-skills.git
 mkdir -p ~/.claude/skills ~/.agents/skills
 for s in aws-readonly-investigation terraform-plan-review secure-code-review \
          iam-policy-review network-rules-review incident-triage detection-rule-authoring \
@@ -59,7 +59,7 @@ Codex follows symlinked skill folders. Codex also scans `.agents/skills` in pare
 ### Optional third-party installer
 
 ```
-npx skills add <OWNER>/cloud-security-skills
+npx skills add Franxx20/cloud-security-skills
 ```
 
 `skills` is an independent command-line tool, not maintained here. Its options and the install locations it uses per agent change between versions; read its documentation and review what it writes before use.
