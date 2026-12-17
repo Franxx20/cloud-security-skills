@@ -1,0 +1,10 @@
+{
+  "name": "cloud-security-skills",
+  "version": "0.1.0",
+  "description": "Read-only AWS investigation, Terraform plan review, secure code review for Python and Go, IAM policy review, network rules review, incident triage, detection rule authoring, IaC drift checking, PR review triage, and Python and Go bug fixing.",
+  "author": {
+    "name": "<OWNER>"
+  },
+  "license": "MIT",
+  "keywords": ["aws", "terraform", "security", "code-review", "iam", "incident-response", "detection", "sigma", "drift", "pr-review", "bug-fix", "python", "go"]
+}

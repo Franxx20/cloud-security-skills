@@ -1,0 +1,16 @@
+{
+  "name": "cloud-security-skills",
+  "description": "Portable agent skills for cloud security engineering: read-only AWS investigation, Terraform plan review, secure code review, IAM policy review, network rules review, incident triage, detection rule authoring, IaC drift checking, PR review triage, and Python and Go bug fixing.",
+  "owner": {
+    "name": "<OWNER>"
+  },
+  "plugins": [
+    {
+      "name": "cloud-security-skills",
+      "source": "./",
+      "description": "Read-only AWS investigation, Terraform plan review, secure code review for Python and Go, IAM policy review, network rules review, incident triage, detection rule authoring, IaC drift checking, PR review triage, and Python and Go bug fixing.",
+      "category": "security",
+      "tags": ["aws", "terraform", "security", "code-review", "iam", "incident-response", "detection", "sigma", "drift", "pr-review", "bug-fix", "python", "go"]
+    }
+  ]
+}
